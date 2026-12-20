@@ -1,5 +1,9 @@
 # OPA
 
+## Documentation
+
+- [Description of OPA and its complete backend structure](docs/OPA-STRUCTURE.md)
+
 OPA is a server-backed teaching workspace for creating, editing, versioning, printing, and emailing curriculum-grounded teaching materials.
 
 ## Stack
